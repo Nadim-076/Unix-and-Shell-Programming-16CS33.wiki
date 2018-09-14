@@ -9,3 +9,7 @@ The format will be familiar to those who are used to standard syslog logging. Ho
 
 You may notice that all of the timestamps being displayed are local time. This is available for every log entry now that we have our local time set correctly on our system. All of the logs are displayed using this new information.
 
+Snap of output:
+https://github.com/Nadim-076/Unix-and-Shell-Programming-16CS33/blob/master/assignment%200.1.PNG
+
+Output explanation:
