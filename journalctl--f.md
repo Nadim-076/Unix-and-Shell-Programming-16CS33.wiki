@@ -12,4 +12,4 @@ You may notice that all of the timestamps being displayed are local time. This i
 https://github.com/Nadim-076/Unix-and-Shell-Programming-16CS33/blob/master/assignment%200.2.PNG
 
 **Output explanation**:
-Print all possible data values the specified field can take in all entries of the journal.
+Shows only the most recent journal entries.
